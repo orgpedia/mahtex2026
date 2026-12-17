@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahtex2026.orgpedia.in/sitemap.xml
