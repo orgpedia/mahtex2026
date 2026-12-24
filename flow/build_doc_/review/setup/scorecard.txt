@@ -1,16 +1,16 @@
-mahtex2026: 62 GRs read (0 set aside, left out)
+mahtex2026: 63 GRs read (0 set aside, left out)
 
 each cell: how many, and their share of the column's GRs (or of what the measure says, [of ...])
 
                                                          all     before 2010       2010-2019       from 2020
-GRs                                                       62               0               0              62
-pages                                                    304               0               0             304
+GRs                                                       63               0               0              63
+pages                                                    307               0               0             307
 pages read by OCR                                          0               0               0               0
 
 scans (a page with no text layer)                    0 (0%)               -               -          0 (0%) 
 legacy font or hidden text, read by OCR              0 (0%)               -               -          0 (0%) 
 pages read by OCR [of pages]                         0 (0%)               -               -          0 (0%) 
-words a page (median)                                   233               -               -             233 
+words a page (median)                                   232               -               -             232 
 under 30 words a page                                0 (0%)               -               -          0 (0%) 
 characters not converted                             0 (0%)               -               -          0 (0%) 
 no subject                                           0 (0%)               -               -          0 (0%) 
@@ -23,14 +23,14 @@ no decision section                                  0 (0%)               -     
 no masthead section                                  0 (0%)               -               -          0 (0%) 
 no signature section                                 0 (0%)               -               -          0 (0%) 
 a section found without its heading                  0 (0%)               -               -          0 (0%) 
-with tables                                      43 (69.4%)               -               -      43 (69.4%) 
+with tables                                      43 (68.3%)               -               -      43 (68.3%) 
 a table cell spilling                                0 (0%)               -               -          0 (0%) 
 a scan's table not kept                              0 (0%)               -               -          0 (0%) 
 flagged: a sentence cut in two                       0 (0%)               -               -          0 (0%) 
-flagged: a table to check                        21 (33.9%)               -               -      21 (33.9%) 
+flagged: a table to check                        21 (33.3%)               -               -      21 (33.3%) 
 flagged: list lines read as one paragraph            0 (0%)               -               -          0 (0%) 
-flagged: suspect characters                        5 (8.1%)               -               -        5 (8.1%) 
-issue date = portal's date (of those read)        60 (100%)               -               -       60 (100%) 
+flagged: suspect characters                        5 (7.9%)               -               -        5 (7.9%) 
+issue date = portal's date (of those read)        61 (100%)               -               -       61 (100%) 
 GR code = portal's code (of those read)                   -               -               -               - 
 
 (no other department's scorecard: nothing compared)
